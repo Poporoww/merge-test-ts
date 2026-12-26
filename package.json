@@ -1,7 +1,7 @@
 {
   "name": "merge-test-ts",
   "version": "1.0.0",
-  "description": "��#\u0000 \u0000m\u0000e\u0000r\u0000g\u0000e\u0000-\u0000t\u0000e\u0000s\u0000t\u0000-\u0000t\u0000s\u0000\r\u0000 \u0000",
+  "description": "Merge three sorted arrays into one ascending array",
   "main": "jest.config.js",
   "scripts": {
     "test": "jest"

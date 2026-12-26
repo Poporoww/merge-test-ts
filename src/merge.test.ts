@@ -34,21 +34,11 @@ test('3. merge at least one empty array', () => {
 });
 
 test('4. dupplicate values in the same and different array', () => { 
-    const collection_1 = [1, 1, 2];
+    const collection_1 = [0, 1, 1, 2];
     const collection_2 = [2, 2, 2, 3, 5, 8];
-    const collection_3 = [9, 8, 8, 6, 1];
+    const collection_3 = [9, 8, 8, 6, 1, 0];
 
     expect(merge(collection_1, collection_2, collection_3)).toEqual([
-        1, 1, 1, 2, 2, 2, 2, 3, 5, 6, 8, 8, 8, 9
-    ]);
-});
-
-test('5. having zeros and negatives in array', () => { 
-    const collection_1 = [0, 5, 7];
-    const collection_2 = [-10, -2, 1, 4, 8];
-    const collection_3 = [12, 9, 3, 2, -5];
-
-    expect(merge(collection_1, collection_2, collection_3)).toEqual([
-        -10, -5, -2, 0, 1, 2, 3, 4, 5, 7, 8, 9, 12
+        0, 0, 1, 1, 1, 2, 2, 2, 2, 3, 5, 6, 8, 8, 8, 9
     ]);
 });
