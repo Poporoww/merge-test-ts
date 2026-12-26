@@ -4,6 +4,7 @@
   "description": "Merge three sorted arrays into one ascending array",
   "main": "jest.config.js",
   "scripts": {
+    "start": "tsc && node dist/index.js",
     "test": "jest"
   },
   "repository": {

@@ -1,6 +1,6 @@
 import {merge} from "./merge";
 
-test('merge three arrays with same length', () => { 
+test('1. merge three arrays with same length', () => { 
     const collection_1 = [1, 5, 9];
     const collection_2 = [2, 3, 7];
     const collection_3 = [8, 6, 4];
