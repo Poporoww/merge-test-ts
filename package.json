@@ -1,0 +1,29 @@
+{
+  "name": "merge-test-ts",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000m\u0000e\u0000r\u0000g\u0000e\u0000-\u0000t\u0000e\u0000s\u0000t\u0000-\u0000t\u0000s\u0000\r\u0000 \u0000",
+  "main": "jest.config.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Poporoww/merge-test-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Poporoww/merge-test-ts/issues"
+  },
+  "homepage": "https://github.com/Poporoww/merge-test-ts#readme",
+  "dependencies": {
+    "jest": "^30.5.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "ts-jest": "^29.4.15"
+  }
+}
