@@ -24,7 +24,7 @@ test('3. merge at least one empty array', () => {
     // empty 3
     expect(merge([], [], [])).toEqual([]);
     // empty 1
-    expect(merge([1, 4], [2], [])).toEqual([1, 2, 4]);
+    expect(merge([1, 4], [], [2])).toEqual([1, 2, 4]);
     expect(merge([3], [5, 9], [])).toEqual([3, 5, 9]);
     expect(merge([], [1, 4, 9], [5, 2])).toEqual([1, 2, 4, 5, 9]);
     // empty 2
@@ -33,7 +33,7 @@ test('3. merge at least one empty array', () => {
     expect(merge([1, 4, 5], [], [])).toEqual([1, 4, 5]);
 });
 
-test('4. dupplicate values in the same and different array', () => { 
+test('4. duplicate values in the same and different array', () => { 
     const collection_1 = [0, 1, 1, 2];
     const collection_2 = [2, 2, 2, 3, 5, 8];
     const collection_3 = [9, 8, 8, 6, 1, 0];
