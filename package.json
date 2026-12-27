@@ -19,12 +19,11 @@
     "url": "https://github.com/Poporoww/merge-test-ts/issues"
   },
   "homepage": "https://github.com/Poporoww/merge-test-ts#readme",
-  "dependencies": {
-    "jest": "^30.5.2"
-  },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
-    "ts-jest": "^29.4.15"
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3"
   }
 }
